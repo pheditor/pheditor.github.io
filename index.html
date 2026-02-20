@@ -5,8 +5,9 @@
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1">
     <title>Pheditor - PHP file editor</title>
-    <link rel="stylesheet" type="text/css" href="https://stackpath.bootstrapcdn.com/bootstrap/4.3.1/css/bootstrap.min.css">
-    <link rel="stylesheet" type="text/css" href="https://stackpath.bootstrapcdn.com/font-awesome/4.7.0/css/font-awesome.min.css">
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css" rel="stylesheet"
+        integrity="sha384-sRIl4kxILFvY47J16cr9ZwB07vP4J8+LH7qKQnuqkuIAvNWLzeN8tE5YBujZqJLB" crossorigin="anonymous">
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/@fortawesome/fontawesome-free@7.2.0/css/all.min.css">
     <link href="https://fonts.googleapis.com/css?family=PT+Sans" rel="stylesheet">
     <style type="text/css">
         h1,
@@ -63,14 +64,9 @@
 
         section img.screenshot {
             width: 100%;
-        }
-
-        .screenshot.desktop {
-            max-width: 480px;
-        }
-
-        .screenshot.mobile {
-            max-width: 200px;
+            border: 1px solid #444;
+            padding: 0.1rem;
+            border-radius: 0.25rem;
         }
 
         .motto {
@@ -93,42 +89,47 @@
 <body>
     <header>
         <div class="container">
-            <h1 class="float-left">Pheditor</h1>
-            <span class="motto float-left">PHP file editor</span>
+            <h1 class="float-start">Pheditor</h1>
+            <span class="motto float-start">PHP file editor</span>
             <div style="clear:both;"></div>
         </div>
     </header>
 
     <section>
-        <a href="https://github.com/pheditor/pheditor" target="_blank" class="fork-me"><img width="149" height="149" src="https://github.blog/wp-content/uploads/2008/12/forkme_right_red_aa0000.png?resize=149%2C149"
+        <a href="https://github.com/pheditor/pheditor" target="_blank" class="fork-me"><img width="149" height="149"
+                src="https://github.blog/wp-content/uploads/2008/12/forkme_right_red_aa0000.png?resize=149%2C149"
                 class="attachment-full size-full" alt="Fork me on GitHub" data-recalc-dims="1"></a>
 
         <div class="container">
-            <p class="text-justify">Pheditor is a single-file, free and open-source file manager and editor serving on
-                web. It can be used as source code editor with features such as syntax highlighting, file history and
-                file managing operations.</p>
+            <p class="text-justify">Pheditor is a free, open-source, single-file web-based file manager and editor. It
+                can be used as a source code editor, featuring syntax highlighting, file history, and file management
+                operations.</p>
 
             <div class="row text-center">
-                <div class="col-sm-6">
-                    <img src="assets/image/screenshot-desktop.png" alt="Pheditor screenshot on desktop" class="screenshot desktop">
-                </div>
-                <div class="col-sm-6">
-                    <img src="assets/image/screenshot-mobile.png" alt="Pheditor screenshot on mobile" class="screenshot mobile">
+                <div class="col-12 text-center">
+                    <picture>
+                        <source srcset="assets/image/screenshot-dark.png" media="(prefers-color-scheme: dark)">
+
+                        <img src="assets/image/screenshot-light.png" alt="Pheditor screenshot" class="screenshot">
+                    </picture>
                 </div>
             </div>
 
             <div class="download text-center">
-                <a href="https://github.com/pheditor/pheditor/archive/refs/heads/main.zip" class="btn btn-success btn-lg">Download latest version (ZIP)</a>
+                <a href="https://github.com/pheditor/pheditor/archive/refs/heads/main.zip"
+                    class="btn btn-success btn-lg">Download latest version (ZIP)</a>
                 <br>
                 <br>
-                <p class="text-dark"><strong>Installation:</strong> Upload the <kbd>pheditor.php</kbd> on web host after downloading.</p>
+                <p class="text-dark"><strong>Installation:</strong> Upload the <kbd>pheditor.php</kbd> on web host after
+                    downloading.</p>
             </div>
         </div>
     </section>
 
     <footer>
         <div class="container text-center">
-            <a href="https://github.com/pheditor/pheditor" target="_blank" title="Pheditor"><i class="fa fa-github fa-5x"></i><span>Pheditor
+            <a href="https://github.com/pheditor/pheditor" target="_blank" title="Pheditor"><i
+                    class="fab fa-github fa-5x"></i><span>Pheditor
                     on GitHub</span></a>
         </div>
     </footer>
